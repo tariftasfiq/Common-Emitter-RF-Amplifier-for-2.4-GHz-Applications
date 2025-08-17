@@ -1,1 +1,2 @@
-# Common-Emitter-RF-Amplifier-for-2.4-GHz-Applications
+This project involves the design and verification of a Common-Emitter RF amplifier specifically optimized for operation at 2.4 GHz. The amplifier achieves crucial performance targets including a minimum gain of 10 dB, a power-added efficiency (PAE) of at least 5%, and a saturation output power (Psat) of 10 dBm or higher. Utilizing gpdk090 technology, this amplifier design is optimized to meet the demands of contemporary wireless communication systems, ensuring it meets rigorous performance standards suitable for integration into advanced RF applications.
+<img width="11206" height="97" alt="image" src="https://github.com/user-attachments/assets/ca22595b-1628-4660-8fbf-8bfbeb0400c4" />
